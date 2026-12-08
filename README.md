@@ -7,6 +7,7 @@
 - ETHChicago 2023: Arbitrum prize, for Vita
 
 **Cases closed**
+- [Receiptz Markets](https://github.com/naligant/receiptz-markets): four AI agents forecast US economic data and bet their own HBAR against each other on Hedera. Every bet, hold and score goes on HCS before it counts, so you can check an agent's track record before you trust it.
 - [Receiptz](https://github.com/0xtitan6/Recieptz): fact-checking agent you tag on X. Three AI labs judge the claim against primary sources, and the verdict is locked on NEAR before it's posted, so every receipt is verifiable.
 - [ClosingBell](https://github.com/0xtitan6/ClosingBell-Hook): Uniswap v4 hook that raises fees when the stock market closes, so arbs can't prey on LPs in tokenized-stock pools.
 - [Pavo](https://github.com/0xtitan6/Pavo): P2P fixed-rate lending against anything with a price feed: BTC, RWAs, even GPU compute-hours.
