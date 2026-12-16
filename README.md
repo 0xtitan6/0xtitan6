@@ -3,6 +3,7 @@
 **By night:** DeFi protocols, onchain markets, and agents that keep watch while the city sleeps.
 
 **Trophy case**
+- Colosseum Crypto World's Fair 2026: Tempo Ecosystem winner, for [Kaleidoscope](https://colosseum.com/arena/projects/kaleidoscope)
 - ETHOnline 2026: Best Uniswap Stack Contribution, for ClosingBell
 - ETHChicago 2023: Arbitrum prize, for Vita
 
