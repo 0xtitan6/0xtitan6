@@ -4,7 +4,7 @@
 
 **Trophy case**
 - Colosseum Crypto World's Fair 2026: Tempo Ecosystem track winner, for [Kaleidoscope](https://colosseum.com/arena/projects/kaleidoscope)
-- ETHOnline 2026: Best Uniswap Stack Contribution, for ClosingBell
+- ETHOnline 2026: Best Uniswap Stack Contribution, for [ClosingBell](https://ethglobal.com/showcase/closingbell-hook-2q87o)
 - ETHChicago 2023: Arbitrum prize, for Vita
 
 **Cases closed**
